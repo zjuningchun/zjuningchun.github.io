@@ -1,0 +1,1001 @@
+/* ==========================================================================
+   UI Theme Enhancement — Ningchun Liu Academic Homepage
+   Pure presentation layer. Loaded AFTER the compiled theme stylesheet.
+   No resume content is changed; only visual styling is enhanced.
+   ========================================================================== */
+
+:root {
+  --ui-navy: #123a6b;
+  --ui-navy-deep: #0d2c52;
+  --ui-blue: #1d5fa8;
+  --ui-blue-2: #2f74c0;
+  --ui-sky: #eaf2fb;
+  --ui-gold: #c9a24b;
+  --ui-ink: #22304a;
+  --ui-body: #3c4a63;
+  --ui-muted: #6b7a90;
+  --ui-line: #e4eaf3;
+  --ui-line-soft: #edf1f7;
+  --ui-bg: #f3f6fb;
+  --ui-card: #ffffff;
+  --ui-radius: 16px;
+  --ui-shadow: 0 1px 2px rgba(18, 58, 107, 0.05),
+               0 14px 34px -18px rgba(18, 58, 107, 0.22);
+  --ui-shadow-hover: 0 2px 6px rgba(18, 58, 107, 0.07),
+                     0 20px 44px -20px rgba(18, 58, 107, 0.32);
+  --ui-font: "Inter", "SF Pro Text", -apple-system, BlinkMacSystemFont,
+             "Segoe UI", "PingFang SC", "Hiragino Sans GB",
+             "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC",
+             "Helvetica Neue", Arial, sans-serif;
+}
+
+/* --------------------------------------------------------------------------
+   Base / global
+   -------------------------------------------------------------------------- */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--ui-font) !important;
+  color: var(--ui-body);
+  line-height: 1.7;
+  background:
+    radial-gradient(1200px 440px at 50% -180px, rgba(47, 116, 192, 0.12), transparent 62%),
+    linear-gradient(180deg, #edf2f9 0%, var(--ui-bg) 340px, var(--ui-bg) 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(29, 95, 168, 0.18);
+  color: var(--ui-navy-deep);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c6d3e5;
+  border-radius: 8px;
+  border: 2px solid var(--ui-bg);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a6bbd4;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--ui-blue-2);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* --------------------------------------------------------------------------
+   Masthead / top navigation
+   -------------------------------------------------------------------------- */
+
+.masthead {
+  background: rgba(255, 255, 255, 0.82);
+  -webkit-backdrop-filter: saturate(180%) blur(14px);
+  backdrop-filter: saturate(180%) blur(14px);
+  border-bottom: 1px solid rgba(228, 234, 243, 0.9);
+  box-shadow: 0 1px 0 rgba(18, 58, 107, 0.03);
+}
+
+.masthead__inner-wrap {
+  max-width: 1200px !important;
+  padding: 0 24px !important;
+  font-family: var(--ui-font);
+}
+
+.greedy-nav {
+  background: transparent;
+  min-width: 0;
+}
+
+.greedy-nav .visible-links {
+  display: table;
+}
+
+.greedy-nav .visible-links a {
+  position: relative;
+  display: inline-block;
+  margin: 0 3px;
+  padding: 8px 13px;
+  border-radius: 9px;
+  color: #33415c;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: color 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+/* remove the theme's old scaleX underline */
+.greedy-nav .visible-links a::before {
+  display: none;
+}
+
+.greedy-nav .visible-links a:hover {
+  color: var(--ui-navy);
+  background: var(--ui-sky);
+}
+
+.greedy-nav .visible-links a.is-active {
+  color: #fff;
+  background: linear-gradient(135deg, var(--ui-navy), var(--ui-blue));
+  box-shadow: 0 7px 15px -7px rgba(18, 58, 107, 0.6);
+}
+
+/* Brand / home item */
+.greedy-nav .visible-links .masthead__menu-home-item a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  color: var(--ui-navy) !important;
+  letter-spacing: 0.01em;
+}
+
+.greedy-nav .visible-links .masthead__menu-home-item a::before {
+  content: "N";
+  position: static;
+  transform: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  flex: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--ui-navy), var(--ui-blue-2));
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 5px 11px -4px rgba(18, 58, 107, 0.65);
+}
+
+.masthead__menu-home-item a:hover {
+  background: var(--ui-sky);
+}
+
+/* Hamburger button (mobile) */
+.greedy-nav button {
+  top: 50%;
+  right: 0;
+  width: 42px;
+  height: 38px;
+  padding: 0;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ui-navy) !important;
+  border-radius: 10px;
+  box-shadow: 0 7px 15px -7px rgba(18, 58, 107, 0.6);
+  transition: background-color 0.18s ease;
+}
+
+.greedy-nav button:hover {
+  background: var(--ui-blue) !important;
+}
+
+/* Gold dot on the hamburger when the active section is inside the collapsed menu */
+.greedy-nav button.has-active::after {
+  content: "";
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ui-gold);
+  border: 1.5px solid #fff;
+  box-sizing: border-box;
+}
+
+/* Defensive: when greedy-nav has collapsed nothing (count="0"), the
+   hamburger must stay hidden even if its .hidden class is delayed. */
+.greedy-nav button[count="0"] {
+  visibility: hidden;
+}
+
+.navicon,
+.navicon::before,
+.navicon::after {
+  background: #fff !important;
+}
+
+/* Collapsed dropdown */
+.greedy-nav .hidden-links {
+  top: calc(100% + 10px);
+  margin-top: 0;
+  padding: 6px;
+  border: 1px solid var(--ui-line);
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: var(--ui-shadow-hover);
+  overflow: hidden;
+}
+
+.greedy-nav .hidden-links::before,
+.greedy-nav .hidden-links::after {
+  display: none;
+}
+
+.greedy-nav .hidden-links li {
+  border-bottom: 1px solid var(--ui-line-soft);
+}
+
+.greedy-nav .hidden-links li:last-child {
+  border-bottom: 0;
+}
+
+.greedy-nav .hidden-links a {
+  display: block;
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #33415c;
+}
+
+.greedy-nav .hidden-links a:hover {
+  color: var(--ui-navy);
+  background: var(--ui-sky);
+}
+
+/* --------------------------------------------------------------------------
+   Layout: main container + sidebar / content columns
+   -------------------------------------------------------------------------- */
+
+#main {
+  max-width: 1200px !important;
+  margin: 30px auto 0 !important;
+  padding: 0 24px !important;
+}
+
+@media (min-width: 925px) {
+  .sidebar {
+    width: 252px !important;
+    float: left;
+    margin-right: 28px;
+    position: -webkit-sticky;
+    position: sticky;
+    top: 78px;
+  }
+
+  .page {
+    width: calc(100% - 280px) !important;
+    float: left;
+    margin-left: 0 !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Sidebar profile card
+   -------------------------------------------------------------------------- */
+
+.profile_box {
+  position: relative;
+  display: block !important;
+  padding: 30px 22px 22px;
+  text-align: center;
+  background: var(--ui-card);
+  border: 1px solid var(--ui-line);
+  border-radius: var(--ui-radius);
+  box-shadow: var(--ui-shadow);
+  overflow: hidden;
+}
+
+.profile_box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--ui-navy), var(--ui-blue-2) 55%, #82b4e7);
+}
+
+.profile_box .author__avatar {
+  display: block;
+  width: auto;
+  margin: 4px 0 0;
+  text-align: center;
+}
+
+.profile_box .author__avatar img {
+  width: 132px !important;
+  height: 132px;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  padding: 0 !important;
+  margin: 0 auto;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 2px #d2dff0, 0 16px 30px -12px rgba(18, 58, 107, 0.5);
+  transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.3, 1),
+              box-shadow 0.35s ease;
+}
+
+.profile_box .author__avatar img:hover {
+  transform: scale(1.045);
+  box-shadow: 0 0 0 2px #b7cde8, 0 20px 38px -12px rgba(18, 58, 107, 0.55);
+}
+
+.author__content {
+  display: block !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+}
+
+.author__name {
+  margin: 15px 0 2px !important;
+  font-family: var(--ui-font);
+  font-size: 22px !important;
+  font-weight: 800 !important;
+  line-height: 1.28;
+  letter-spacing: -0.01em;
+  color: var(--ui-navy);
+}
+
+/* author.name is empty in _config.yml — provide a no-JS fallback */
+.author__name:empty::before {
+  content: "Ningchun Liu";
+}
+
+.author__urls-wrapper {
+  display: block !important;
+  width: 100%;
+  margin: 0 !important;
+  cursor: default;
+}
+
+.author__urls {
+  display: block !important;
+  position: static !important;
+  z-index: auto !important;
+  margin: 15px 0 0 !important;
+  padding: 14px 0 0 !important;
+  list-style: none;
+  border: 0 !important;
+  border-top: 1px dashed var(--ui-line) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.author__urls::before,
+.author__urls::after {
+  display: none !important;
+}
+
+.author__urls li {
+  margin: 0;
+  white-space: normal !important;
+}
+
+/* Hide the empty description row the theme renders for an empty site.description */
+.author__urls > li:has(> div:empty) {
+  display: none !important;
+}
+
+/* Location / employer line: a non-empty li without a link.
+   JS adds .ui-location; the :has() rules below are the no-JS fallback. */
+.author__urls > li.ui-location {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 12px;
+  text-align: left;
+  color: var(--ui-muted);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.author__urls > li.ui-location i {
+  width: 18px;
+  flex: none;
+  text-align: center;
+  color: var(--ui-blue-2);
+  font-size: 14px;
+}
+
+/* No-JS fallback for browsers that support :has() */
+.author__urls > li:not(:has(a)):not(:has(> div:empty)) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 12px;
+  text-align: left;
+  color: var(--ui-muted);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.author__urls > li:not(:has(a)):not(:has(> div:empty)) i {
+  width: 18px;
+  flex: none;
+  text-align: center;
+  color: var(--ui-blue-2);
+  font-size: 14px;
+}
+
+.author__urls li a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 4px !important;
+  padding: 8px 12px !important;
+  border-radius: 9px;
+  color: #3d4c66;
+  font-size: 13.5px !important;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: left;
+  text-decoration: none !important;
+  transition: color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
+}
+
+.author__urls li a i {
+  width: 18px;
+  flex: none;
+  text-align: center;
+  color: var(--ui-blue-2);
+  font-size: 14px;
+}
+
+.author__urls li a:hover {
+  color: var(--ui-navy);
+  background: var(--ui-sky);
+  transform: translateX(3px);
+  text-decoration: none !important;
+}
+
+/* the redundant mobile icon row is replaced by the full list above */
+.author__urls_sm {
+  display: none !important;
+}
+
+/* --------------------------------------------------------------------------
+   Main content card
+   -------------------------------------------------------------------------- */
+
+.page__content {
+  padding: 38px 46px 42px;
+  margin-bottom: 48px;
+  background: var(--ui-card);
+  border: 1px solid var(--ui-line);
+  border-radius: var(--ui-radius);
+  box-shadow: var(--ui-shadow);
+  font-size: 15px;
+  line-height: 1.78;
+  color: var(--ui-body);
+}
+
+/* Language switcher (first div in the markdown) */
+.page__content > div:first-child {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 5px;
+  margin: 0 0 18px !important;
+  font-size: 0;
+}
+
+.page__content > div:first-child a {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ui-muted);
+  padding: 6px 16px;
+  border: 1px solid var(--ui-line);
+  border-radius: 999px;
+  background: #f7f9fc;
+  text-decoration: none;
+  transition: color 0.18s ease, background-color 0.18s ease,
+              border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.page__content > div:first-child a:hover {
+  color: #fff;
+  background: var(--ui-navy);
+  border-color: var(--ui-navy);
+}
+
+.page__content > div:first-child a.active {
+  color: #fff;
+  background: linear-gradient(135deg, var(--ui-navy), var(--ui-blue));
+  border-color: transparent;
+  box-shadow: 0 7px 15px -7px rgba(18, 58, 107, 0.6);
+}
+
+/* --------------------------------------------------------------------------
+   Headings & anchors
+   -------------------------------------------------------------------------- */
+
+.page__content h1,
+.page__content h2,
+.page__content h3 {
+  font-family: var(--ui-font);
+}
+
+.page__content h1 {
+  position: relative;
+  margin: 42px 0 16px;
+  padding: 0 0 13px;
+  border-bottom: 1px solid var(--ui-line);
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--ui-navy);
+  scroll-margin-top: 86px;
+}
+
+.page__content h1:first-of-type {
+  margin-top: 6px;
+}
+
+.page__content h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 54px;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--ui-navy), var(--ui-blue-2));
+}
+
+.page__content h2 {
+  margin: 27px 0 12px;
+  padding: 2px 0 2px 12px;
+  border-left: 4px solid var(--ui-blue-2);
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--ui-navy);
+  scroll-margin-top: 86px;
+}
+
+.page__content h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ui-ink);
+}
+
+/* Neutralize the theme's anchor-offset hacks; use scroll-margin instead */
+.page__content .anchor {
+  display: block;
+  height: 0;
+  scroll-margin-top: 84px;
+}
+
+.page__content .anchor::before,
+#about-me::before {
+  content: none !important;
+  height: 0 !important;
+  margin: 0 !important;
+}
+
+#about-me {
+  margin-top: 0 !important;
+}
+
+/* --------------------------------------------------------------------------
+   Typography: paragraphs, links, emphasis
+   -------------------------------------------------------------------------- */
+
+.page__content p {
+  margin: 0 0 0.85em;
+}
+
+.page__content a {
+  color: var(--ui-blue);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(29, 95, 168, 0.28);
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+
+.page__content a:hover {
+  color: var(--ui-navy);
+  border-bottom-color: var(--ui-navy);
+}
+
+.page__content strong {
+  color: var(--ui-ink);
+  font-weight: 700;
+}
+
+/* Highlight the author's own name in publication entries (added by JS) */
+.page__content strong.self-name {
+  color: var(--ui-navy) !important;
+  padding: 0 2px;
+  border-radius: 2px;
+  background: linear-gradient(transparent 60%, rgba(201, 162, 75, 0.32) 60%);
+}
+
+/* Intro / affiliation block right under the first heading */
+.page__content h1:first-of-type + p {
+  margin: 14px 0 18px;
+  padding: 15px 19px;
+  background: linear-gradient(180deg, #f6fafd, #fbfdff);
+  border: 1px solid var(--ui-line);
+  border-left: 4px solid var(--ui-blue-2);
+  border-radius: 12px;
+  font-size: 15.5px;
+  line-height: 1.9;
+  color: var(--ui-ink);
+}
+
+/* --------------------------------------------------------------------------
+   Lists
+   -------------------------------------------------------------------------- */
+
+.page__content ul {
+  margin: 0.4em 0 1.2em;
+  padding-left: 1.4em;
+}
+
+.page__content li {
+  margin-bottom: 0.45em;
+}
+
+/* ---- Publication / subsection cards (every h2 followed by a list) ---- */
+
+.page__content h2 + ul {
+  list-style: none;
+  margin: 6px 0 22px;
+  padding-left: 0;
+}
+
+.page__content h2 + ul > li {
+  position: relative;
+  margin-bottom: 10px;
+  padding: 11px 16px 11px 18px;
+  background: #fbfcfe;
+  border: 1px solid var(--ui-line);
+  border-left: 3px solid #ccd9ea;
+  border-radius: 11px;
+  font-size: 13.5px;
+  line-height: 1.72;
+  color: #3a4861;
+  transition: transform 0.18s ease, box-shadow 0.18s ease,
+              border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.page__content h2 + ul > li:hover {
+  background: #fff;
+  border-color: #c2d4ea;
+  border-left-color: var(--ui-blue);
+  box-shadow: 0 12px 26px -15px rgba(18, 58, 107, 0.45);
+  transform: translateX(3px);
+}
+
+/* Service & Teaching: lighter compact rows instead of heavy cards */
+.page__content h1#service ~ h2 + ul > li,
+.page__content h1#teaching-experience ~ h2 + ul > li {
+  padding: 4px 0 4px 16px;
+  margin-bottom: 6px;
+  background: transparent;
+  border: 0;
+  border-left: 3px solid #d7e1ef;
+  border-radius: 0;
+}
+
+.page__content h1#service ~ h2 + ul > li:hover,
+.page__content h1#teaching-experience ~ h2 + ul > li:hover {
+  background: transparent;
+  border-left-color: var(--ui-blue-2);
+  box-shadow: none;
+  transform: none;
+}
+
+/* ---- News timeline ---- */
+
+.page__content h1#news + ul {
+  list-style: none;
+  margin: 8px 0 24px;
+  padding-left: 0;
+}
+
+.page__content h1#news + ul > li {
+  position: relative;
+  margin-bottom: 9px;
+  padding: 11px 16px 11px 38px;
+  background: linear-gradient(90deg, #eff6fd 0%, #fbfdff 72%);
+  border: 1px solid #dfeaf7;
+  border-radius: 11px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #3a4861;
+}
+
+.page__content h1#news + ul > li::before {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: 19px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ui-blue-2);
+  box-shadow: 0 0 0 4px rgba(47, 116, 192, 0.14);
+}
+
+/* ---- Links grid ---- */
+
+.page__content h1#links + ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(232px, 1fr));
+  gap: 12px;
+  margin: 10px 0 8px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.page__content h1#links + ul > li {
+  margin: 0;
+}
+
+.page__content h1#links + ul > li a {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  height: 100%;
+  padding: 14px 16px;
+  background: #fbfcfe;
+  border: 1px solid var(--ui-line);
+  border-bottom: 1px solid var(--ui-line);
+  border-radius: 12px;
+  color: var(--ui-navy);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.page__content h1#links + ul > li a::before {
+  content: "";
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  background: linear-gradient(135deg, var(--ui-navy), var(--ui-blue-2));
+  box-shadow: 0 3px 8px -2px rgba(18, 58, 107, 0.5);
+}
+
+.page__content h1#links + ul > li a:hover {
+  transform: translateY(-2px);
+  background: #fff;
+  border-color: #b8cde8;
+  box-shadow: var(--ui-shadow-hover);
+}
+
+/* ---- PDF / BIB pill buttons (visual only; original text hidden) ---- */
+
+.page__content li a[href$=".pdf"],
+.page__content li a[href$="_bib.txt"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 46px;
+  margin: 3px 5px 3px 0;
+  padding: 2px 10px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 0; /* hide the original "[pdf]"/"[bib]" text */
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.7;
+  text-decoration: none;
+  vertical-align: 1px;
+  transition: color 0.18s ease, background-color 0.18s ease,
+              border-color 0.18s ease, transform 0.18s ease;
+}
+
+.page__content li a[href$=".pdf"]::before {
+  content: "PDF";
+  font-size: 10.5px;
+}
+
+.page__content li a[href$=".pdf"] {
+  color: #b42318;
+  background: #fef3f2;
+  border-color: #fbd5d1;
+}
+
+.page__content li a[href$=".pdf"]:hover {
+  color: #fff;
+  background: #b42318;
+  border-color: #b42318;
+  border-bottom-color: #b42318;
+  transform: translateY(-1px);
+}
+
+.page__content li a[href$="_bib.txt"]::before {
+  content: "BIB";
+  font-size: 10.5px;
+}
+
+.page__content li a[href$="_bib.txt"] {
+  color: #175cd3;
+  background: #eff6ff;
+  border-color: #c7ddfb;
+}
+
+.page__content li a[href$="_bib.txt"]:hover {
+  color: #fff;
+  background: #175cd3;
+  border-color: #175cd3;
+  border-bottom-color: #175cd3;
+  transform: translateY(-1px);
+}
+
+/* --------------------------------------------------------------------------
+   Footer credit ("Template of This Page") — keep it quiet
+   -------------------------------------------------------------------------- */
+
+.page__content h1:last-of-type {
+  margin-top: 40px;
+  padding-bottom: 0;
+  border-bottom: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ui-muted);
+}
+
+.page__content h1:last-of-type::after {
+  display: none;
+}
+
+.page__content h1:last-of-type + p {
+  font-size: 12.5px;
+  color: var(--ui-muted);
+}
+
+/* --------------------------------------------------------------------------
+   Responsive
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 924px) {
+  #main {
+    margin-top: 18px !important;
+    padding: 0 14px !important;
+  }
+
+  .sidebar {
+    width: 100% !important;
+    float: none !important;
+    margin: 0 0 18px !important;
+    position: static !important;
+  }
+
+  .page {
+    width: 100% !important;
+    float: none !important;
+    margin: 0 !important;
+  }
+
+  .profile_box {
+    padding: 26px 18px 18px;
+  }
+
+  .profile_box .author__avatar img {
+    width: 104px !important;
+    height: 104px;
+  }
+
+  .page__content {
+    padding: 24px 18px 28px;
+    border-radius: 14px;
+  }
+
+  .page__content h1 {
+    font-size: 21px;
+  }
+
+  .page__content h2 {
+    font-size: 15.5px;
+  }
+
+  .page__content h2 + ul > li {
+    padding: 10px 13px;
+    font-size: 13px;
+  }
+
+  .page__content h1#links + ul {
+    grid-template-columns: 1fr;
+  }
+
+  .masthead__inner-wrap {
+    padding: 0 14px !important;
+  }
+}
+
+@media (max-width: 560px) {
+  .page__content {
+    padding: 18px 13px 22px;
+  }
+
+  .page__content h1 {
+    font-size: 19.5px;
+  }
+
+  .page__content > div:first-child a {
+    padding: 5px 12px;
+  }
+
+  .page__content h1:first-of-type + p {
+    padding: 13px 14px;
+    font-size: 14.5px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Print
+   -------------------------------------------------------------------------- */
+
+@media print {
+  body {
+    background: #fff;
+  }
+
+  .masthead,
+  .sidebar,
+  .author__urls_sm {
+    display: none !important;
+  }
+
+  #main {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .page {
+    width: 100% !important;
+    float: none !important;
+  }
+
+  .page__content {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .page__content h2 + ul > li,
+  .page__content h1#news + ul > li,
+  .page__content h1#links + ul > li a {
+    break-inside: avoid;
+    box-shadow: none !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Reduced motion
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
