@@ -22,12 +22,10 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 # About Me
 刘宁春，博士，助理研究员/实验师  
-<a href="https://pi.zju.edu.cn/">浙江大学国家卓越工程师学院</a>  
-浙江大学工程师学院  
-浙江工程师学院  
+<a href="https://pi.zju.edu.cn/">浙江大学国家卓越工程师学院</a>（浙江工程师学院、浙江大学工程师学院）  
 浙江省空域感知与自主无人系统重点实验室  
 
-2026年3月至今，我在浙江大学国家卓越工程师学院工作，主要从事人工智能、信息网络领域的科研与实践教学。2023年6月至2026年2月，我在<a href="https://www.zhejianglab.org/lab/home">之江实验室</a>高效能计算设施研究中心工作，主要从事AI基础设施网络可观测、故障诊断与效能优化。2023年6月，我从<a href="https://eie.bjtu.edu.cn/">北京交通大学电子信息工程学院</a>移动专用网络国家工程研究中心（原下一代互联网互联设备国家工程实验室）毕业，在<a href="https://eie.bjtu.edu.cn/faculty/7637.html">郜帅</a>教授指导下获得通信与信息系统专业工学博士学位。2016年7月，我从大连交通大学电气信息学院（现拆分为<a href="http://srie.djtu.edu.cn/">大连交通大学轨道智能工程学院</a>和<a href="http://dxxy.djtu.edu.cn/">大连交通大学电气工程学院</a>）获得通信工程（铁道信号）专业工学学士学位。  
+2026年3月至今，我在浙江大学国家卓越工程师学院主要从事工业人工智能、新型网络体系架构领域的实验教学与科研工作。2023年6月至2026年2月，我在<a href="https://www.zhejianglab.org/lab/home">之江实验室</a>高效能计算设施研究中心从事AI基础设施网络可观测、故障诊断与效能优化相关工作。2023年6月，我从<a href="https://eie.bjtu.edu.cn/">北京交通大学电子信息工程学院</a>移动专用网络国家工程研究中心（原下一代互联网互联设备国家工程实验室）毕业，在<a href="https://eie.bjtu.edu.cn/faculty/7637.html">郜帅</a>教授指导下获得通信与信息系统专业工学博士学位。2016年7月，我从大连交通大学电气信息学院（现拆分为<a href="http://dxxy.djtu.edu.cn/">大连交通大学电气工程学院</a>和<a href="http://srie.djtu.edu.cn/">大连交通大学轨道智能工程学院</a>）获得通信工程（铁道信号）专业工学学士学位。  
 
 我的研究方向是工业人工智能，新型网络体系架构（包括信息中心网络、软件定义网络、数据（智算）中心网络等）、网络安全。  
 
@@ -37,8 +35,9 @@ I have published more than 10 papers with total <a href='https://scholar.google.
 
 <span class='anchor' id='news'></span>
 # News
-- 2026年9月，主持的浙江省教育厅一般科研项目“面向铁路信号设备故障诊断的领域模型微调及部署研究”立项。
-- 2026年4月，主持的浙江大学AI for LAB智能实验技术项目“基于AI模型的工业质检实践教学平台研制”立项。
+- 2027年1月，作为核心骨干参与的国家自然科学基金重点项目“具身智能体网络通感算融合基础理论与关键技术”获批立项。
+- 2026年9月，主持的浙江省教育厅一般科研项目“面向铁路信号设备故障诊断的领域模型微调及部署研究”获批立项。
+- 2026年4月，主持的浙江大学AI for LAB智能实验技术项目“基于AI模型的工业质检实践教学平台研制”获批立项。
 - 2026年3月，加入浙江大学国家卓越工程师学院。
 <!--
 <span style="color:red;">Apr. 2024</span>: I am honored to be invited to serve as the Session Chair on 2024 The 9th International Conference on Computer and Communication Systems (<a href="https://www.icccs.org/icccs2024.html">ICCCS 2024</a>).
