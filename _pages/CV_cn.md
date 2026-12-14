@@ -35,10 +35,10 @@ I have published more than 10 papers with total <a href='https://scholar.google.
 
 <span class='anchor' id='news'></span>
 # News
-- 2027年1月，作为核心骨干参与的国家自然科学基金重点项目“具身智能体网络通感算融合基础理论与关键技术”获批立项。
-- 2026年9月，主持的浙江省教育厅一般科研项目“面向铁路信号设备故障诊断的领域模型微调及部署研究”获批立项。
-- 2026年4月，主持的浙江大学AI for LAB智能实验技术项目“基于AI模型的工业质检实践教学平台研制”获批立项。
-- 2026年3月，加入浙江大学国家卓越工程师学院。
+- 2027.01，作为核心骨干参与的国家自然科学基金重点项目“具身智能体网络通感算融合基础理论与关键技术”获批立项。
+- 2026.09，主持的浙江省教育厅一般科研项目“面向铁路信号设备故障诊断的领域模型微调及部署研究”获批立项。
+- 2026.04，主持的浙江大学AI for LAB智能实验技术项目“基于AI模型的工业质检实践教学平台研制”获批立项。
+- 2026.03，加入浙江大学国家卓越工程师学院。
 <!--
 <span style="color:red;">Apr. 2024</span>: I am honored to be invited to serve as the Session Chair on 2024 The 9th International Conference on Computer and Communication Systems (<a href="https://www.icccs.org/icccs2024.html">ICCCS 2024</a>).
 -->
@@ -121,7 +121,7 @@ I have published more than 10 papers with total <a href='https://scholar.google.
 <span class='anchor' id='news'></span>
 
 # Links
-- <a href="https://pi.zju.edu.cn/">浙江大学国家卓越工程师学院  
+- <a href="https://pi.zju.edu.cn/">浙江大学工程师学院  
 - <a href="https://www.zhejianglab.org/">之江实验室  
 - <a href="https://www.bjtu.edu.cn/">北京交通大学  
 - <a href="https://www.djtu.edu.cn/">大连交通大学
