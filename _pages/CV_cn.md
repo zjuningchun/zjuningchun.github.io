@@ -109,13 +109,15 @@ I have published more than 10 papers with total <a href='https://scholar.google.
 
 # Teaching Experience
 ## Zhejiang University
-- 大模型开发与部署实践, 2025-2026学年春学期
+- 工程智能技术创新与实践，专业学位通识类实践课程，2026-2027学年秋起（主讲基于AI模型的工业质检实践模块）
+- 高阶工程认知实践，专业学位通识类实践课程，2025-2026学年春起（主讲人工智能技术实践 创新系统模块）
+- 工程管理实践，工程管理专业通识类实践课程，2026-2027学年秋起（主讲人工智能技术实践 模块）
 
 ## Beijing Jiaotong University
-- C语言课程，2017-2018学年秋学期，2018-2019学年秋学期，2019-2020学年秋学期
+- C语言程序设计，2017-2018学年/2018-2019学年/2019-2020学年秋（助教）
 
 ## Dalian Jiaotong University
-- 单片机原理及应用，2015-2016学年秋学期
+- 单片机原理及应用，2015-2016学年秋（助教）
 
 <span class='anchor' id='news'></span>
 
